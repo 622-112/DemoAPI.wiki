@@ -15,7 +15,7 @@ But when you busy, please read this page so that you could understand about this
   * Using annotation on Spring.
 - Connecting Multiple DBs
   * Using two Datasource and connecting two DBs.
-  * Library is MyBatis2.
+  * Library is MyBatis2 and JDBC.
   * SELECT Query use on each DBs. 
 
 ## Otfer point of would like to you check
