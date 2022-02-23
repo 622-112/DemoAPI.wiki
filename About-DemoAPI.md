@@ -3,6 +3,8 @@
 - IF I would like to tell my basic creating API skills, I present this.
 - And, my written article's demo.
   * Please check my written: https://qiita.com/622-122
+- Design
+  * please look the spreadsheet: https://docs.google.com/spreadsheets/d/1x3sa6rUVtkWRfz-9Tpa0WrfrSEEjT1liQ9LjLNC1uL8/
 
 # Please check this API
 If you have a few time, I hope you would run this API.<br>
