@@ -5,7 +5,7 @@
   * もしよろしければ此方もご覧ください。 https://qiita.com/622-122
 
 # APIについて
-もしお時間があれば実行してみて頂けると大変うれしく思います。
+もしお時間があれば実行してみて頂けると大変うれしく思います。<br>
 お忙しい場合は、APIの特徴をまとめましたので其方をご覧ください。
 
 ## APIの機能
@@ -26,12 +26,12 @@
   * `add`や`for`でしか利用しない場合、`ArrayList`ではなく`LinkedList`を利用しています。
 
 ## APIを動かす
-### 要件
+### 動作環境
 - Java11以上
 - Docker & Docker-Compose
 ### 実行方法
 1. **MySQLの準備**<br>
-このAPIではMySQLの呼び出しをしており、Docker-Composeでコンテナ化されたMySQLを呼ぶ想定となっています。
+このAPIではMySQLの呼び出しをしており、Docker-Composeでコンテナ化されたMySQLを呼ぶ想定となっています。<br>
 もしご自身のPCにDocker-Composeが入っていればこのプロジェクト内のDockerCompose用定義ファイルで簡単にコンテナを作成することが出来ます。<br>
 `./DockerCompose/mysql_user`と`./DockerCompose/mysql_world`で以下のコマンドを叩いてください。
 
@@ -41,7 +41,7 @@ Docker-Compose up -d
 ```
 
 2. **APIの実行**<br>
-ビルドしたAPIを`./build/libs`に格納しています。
+ビルドしたAPIを`./build/libs`に格納しています。<br>
 その場所で以下のコマンドを叩くことで実行開始します。
 
 ```bash
