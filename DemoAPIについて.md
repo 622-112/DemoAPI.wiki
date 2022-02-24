@@ -6,7 +6,7 @@
 https://qiita.com/622-122
 - 設計
   * インターフェースなどはスプレッドシートにまとめておりますので、此方をご覧ください。<br>
-https://docs.google.com/spreadsheets/d/1x3sa6rUVtkWRfz-9Tpa0WrfrSEEjT1liQ9LjLNC1uL8/
+https://docs.google.com/spreadsheets/d/1x3sa6rUVtkWRfz-9Tpa0WrfrSEEjT1liQ9LjLNC1uL8/edit#gid=705193169
 
 # APIについて
 もしお時間があれば実行してみて頂けると大変うれしく思います。<br>
