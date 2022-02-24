@@ -4,7 +4,7 @@
 - And, my written article's demo.
   * Please check my written: https://qiita.com/622-122
 - Design
-  * please look the spreadsheet: https://docs.google.com/spreadsheets/d/1x3sa6rUVtkWRfz-9Tpa0WrfrSEEjT1liQ9LjLNC1uL8/
+  * please look the spreadsheet: https://docs.google.com/spreadsheets/d/1x3sa6rUVtkWRfz-9Tpa0WrfrSEEjT1liQ9LjLNC1uL8/edit#gid=705193169
 
 # Please check this API
 If you have a few time, I hope you would run this API.<br>
